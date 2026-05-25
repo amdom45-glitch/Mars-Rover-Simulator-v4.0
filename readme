@@ -1,0 +1,43 @@
+# Mars Rover Simulator v4.0
+
+**Zaawansowany symulator wyprawy łazika marsjańskiego**  
+Projekt zaliczeniowy / kwalifikacyjny – Python 3.11+
+
+---
+
+## Opis projektu
+
+Symulator dwuwymiarowej wyprawy łazika po powierzchni Marsa.  
+Projekt został stworzony z naciskiem na **modularność**, **czytelność kodu** oraz **bogactwo mechanik**.
+
+### Główne funkcje
+
+- **10 plików** – czysta architektura modularna (OOP)
+- 3 typy łazików (`Standard`, `Heavy`, `Explorer`)
+- 3 poziomy trudności (`easy`, `normal`, `hard`)
+- Różnorodny teren wpływający na zużycie paliwa
+- Bogata mechanika zdarzeń losowych
+- Specjalne lokacje (kratery, złoża, wraki, jaskinie itp.)
+- System osiągnięć
+- Historia misji zapisywana do pliku JSON
+- Ranking najlepszych misji
+- Zaawansowany, kolorowy interfejs tekstowy
+- Dwa tryby misji: `dotarcie do bazy` lub `maksymalizacja próbek`
+
+---
+
+## Wymagania
+
+- Python **3.11** lub nowszy
+- Tylko biblioteki standardowe (bez instalacji zewnętrznych pakietów)
+
+---
+
+## Uruchomienie
+
+1. Umieść wszystkie pliki w jednym folderze.
+2. Otwórz terminal w tym folderze.
+3. Uruchom polecenie:
+
+```bash
+python main.py

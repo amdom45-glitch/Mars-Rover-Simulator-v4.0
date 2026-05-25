@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-05-25 17:58",
+    "rover_name": "gosc",
+    "type": "Standard",
+    "difficulty": "easy",
+    "steps": 4,
+    "samples": 0,
+    "fuel_left": 0,
+    "distance": 4,
+    "score": 886,
+    "success": false
+  }
+]
